@@ -1,6 +1,6 @@
 On opening the site, we see the following.  
 ![image here](../../Images/web-stylish-flag.png)  
-On heading over to inspect we find a hidden class flag which we edit out and remove hidden  
+On heading over to inspect we find a hidden class flag which we edit by removing hidden  
 ![image 2 here](../../Images/web-stylish-flag2.png)  
 Finally, we can see some text written below  
 ![image 3 here](../../Images/web-stylish-flag3.png)  
